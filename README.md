@@ -10,7 +10,7 @@
   <img src="https://skillicons.dev/icons?i=java,cpp,spring,html,css,js,postgres,maven,docker,git&perline=5" alt="Java, C++, Spring, HTML, CSS, JavaScript, PostgreSQL, Maven, Docker, Git" />
 </p>
 
-## ☕ Λίγα λόγια για μένα
+##  Λίγα λόγια για μένα
 
 ```java
 public class Georgios {
@@ -24,7 +24,7 @@ public class Georgios {
 }
 ```
 
-## 🎯 Projects
+##  Projects
 
 <table>
   <tr>
@@ -45,7 +45,7 @@ public class Georgios {
   </tr>
 </table>
 
-## 📊 GitHub
+##  GitHub
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Giwrghs-code&theme=radical&hide_border=true" alt="GitHub streak" />
